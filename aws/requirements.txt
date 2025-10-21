@@ -1,0 +1,2 @@
+boto3==1.36.5
+prettytable==3.12.0
